@@ -6,6 +6,10 @@ Built as a solo project. Source code is private. This repo documents the archite
 
 [Live Site](https://bhairavaaradhyaa.com) · [Content Automation Engine](https://github.com/harsh01369/contentforge-showcase)
 
+![Bhairav Aaradhyaa](images/hero.png)
+
+![Architecture](images/architecture.png)
+
 ## Metrics
 
 | Metric | Value |
