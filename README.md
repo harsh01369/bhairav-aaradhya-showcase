@@ -2,6 +2,8 @@
 
 A spiritual technology platform for devotees of Bhairava. Live in production with real users and real payments. Three repositories: a React frontend, an Express backend API, and a content automation engine.
 
+[Live Site](https://www.bhairavaaradhyaa.com/)
+
 ## Metrics
 
 | Metric | Value |
