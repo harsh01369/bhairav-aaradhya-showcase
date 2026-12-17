@@ -10,15 +10,17 @@ The source code is private. This page gives the scale and the engineering in out
 
 ## Results
 
-Figures as of November 2026.
+Figures as of 14 December 2026. All growth is organic, with no paid ads.
 
 | Measure | Value |
 |---|---|
-| Pages in the live sitemap | 946 |
-| Organic search growth | 18x in six months |
-| Google generative AI features | 32,600 impressions in three months |
-| Monthly organic social reach | 700,000+ |
-| Countries with users | 50+ |
+| Pages in the live sitemap | 2,300+ |
+| Google Search clicks, 15 June to 14 December | 7,783 |
+| Google clicks a month | 76 in the first 30 days, 2,394 in November |
+| Of those clicks, through Google AI answers | 1,460 |
+| Times shown on Google | 271,209 |
+| Instagram followers (17 December) | 7,234 |
+| Countries that clicked through from Google | 107 |
 | Social content assets generated | 3,500+ |
 
 ## Scale
